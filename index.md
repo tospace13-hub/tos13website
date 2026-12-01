@@ -93,7 +93,7 @@ layout: default
 <p>integrated demonstrator</p>
 </div>
 <div class="stat">
-<span class="stat-value">18</span>
+<span class="stat-value">17</span>
 <p>partner organisations</p>
 </div>
 </div>
@@ -293,7 +293,7 @@ layout: default
 <section class="section section--white" id="consortium">
 <div class="container">
 <h2>The consortium</h2>
-<p class="section-intro">18 organisations, from global brands to repair hubs, form the TOS13 consortium.</p>
+<p class="section-intro">17 organisations, from global brands to repair hubs, form the TOS13 consortium.</p>
 <div class="consortium-groups">
 <div class="consortium-group">
 <h3 class="label">Knowledge institutions</h3>
@@ -321,7 +321,6 @@ layout: default
 <li>Modint</li>
 <li>Hollanders Printing Solutions</li>
 <li>NewTexEco Partners</li>
-<li>ValueSort.ai</li>
 <li>Stichting TexPlus</li>
 <li>United Repair Centre</li>
 <li>VNYX</li>

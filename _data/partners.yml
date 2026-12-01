@@ -66,11 +66,6 @@ partners:
     logo: /assets/images/partners/newtexeco.png
     width: 71
     height: 59
-  - name: "ValueSort.ai"
-    url: https://valuesort.ai/
-    logo: /assets/images/partners/valuesort.png
-    width: 160
-    height: 21
   - name: "Stichting TexPlus"
     url: https://texplus.nl/
     logo: /assets/images/partners/texplus.png

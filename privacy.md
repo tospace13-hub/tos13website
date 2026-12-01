@@ -12,7 +12,7 @@ permalink: /privacy/
 
 <div class="prose">
 <h2>Who we are</h2>
-<p>TOS13 is a fieldlab run by a consortium of 18 organisations, led by Eindhoven University of Technology (TU/e). For anything about your data, email <a href="mailto:privacy@space13.to">privacy@space13.to</a>.</p>
+<p>TOS13 is a fieldlab run by a consortium of 17 organisations, led by Eindhoven University of Technology (TU/e). For anything about your data, email <a href="mailto:privacy@space13.to">privacy@space13.to</a>.</p>
 
 <h2>What we collect</h2>
 <p>When you fill in the <a href="{{ '/join/' | relative_url }}">join form</a>: your name, email address and role; details about your organisation, such as its website, location, size, place in the textile value chain and what it makes or does; your interests and question; and the choices you tick at the end of the form.</p>

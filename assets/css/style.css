@@ -584,48 +584,6 @@ body {
   color: var(--black);
 }
 
-/* === Consortium === */
-.consortium-groups {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.5rem;
-}
-
-.consortium-group--wide {
-  grid-column: 1 / -1;
-}
-
-.consortium-group {
-  padding: 1.75rem 2rem;
-  border: 1px solid rgba(0,0,0,0.15);
-  border-radius: 10px;
-}
-
-.consortium-group ul {
-  list-style: none;
-}
-
-.consortium-group li {
-  padding: 0.35rem 0;
-  border-bottom: 1px solid rgba(0,0,0,0.08);
-  font-size: 0.95rem;
-  color: var(--black);
-}
-
-.consortium-group li:last-child {
-  border-bottom: 0;
-}
-
-.consortium-group--wide ul {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  column-gap: 2rem;
-}
-
-.consortium-group--wide li:nth-last-child(-n+3) {
-  border-bottom: 0;
-}
-
 /* === Partners / CTA === */
 .partners {
   background: var(--black);
@@ -1063,7 +1021,6 @@ body {
   .card-grid--3,
   .quadrant-grid,
   .wp-card,
-  .consortium-groups,
   .steps {
     grid-template-columns: 1fr;
   }
@@ -1136,8 +1093,7 @@ body {
   .phase-card,
   .question,
   .benefit,
-  .quadrant-item,
-  .consortium-group {
+  .quadrant-item {
     padding: 1.5rem 1.25rem;
   }
 
@@ -1151,18 +1107,6 @@ body {
 
   .site-header {
     position: static;
-  }
-
-  .consortium-group--wide ul {
-    grid-template-columns: 1fr;
-  }
-
-  .consortium-group--wide li:nth-last-child(-n+3) {
-    border-bottom: 1px solid rgba(0,0,0,0.08);
-  }
-
-  .consortium-group--wide li:last-child {
-    border-bottom: 0;
   }
 
   /* Phone browsers show only the first page, or nothing: the button opens the full PDF */

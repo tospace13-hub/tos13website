@@ -290,48 +290,6 @@ layout: default
 </div>
 </section>
 
-<section class="section section--white" id="consortium">
-<div class="container">
-<h2>The consortium</h2>
-<p class="section-intro">17 organisations, from global brands to repair hubs, form the TOS13 consortium.</p>
-<div class="consortium-groups">
-<div class="consortium-group">
-<h3 class="label">Knowledge institutions</h3>
-<ul>
-<li>TU/e (lead)</li>
-<li>HvA</li>
-<li>Saxion</li>
-<li>ArtEZ</li>
-</ul>
-</div>
-<div class="consortium-group">
-<h3 class="label">Public</h3>
-<ul>
-<li>TextielLab / TextielMuseum Tilburg</li>
-<li>Gemeente Tilburg</li>
-</ul>
-</div>
-<div class="consortium-group consortium-group--wide">
-<h3 class="label">Industry and SMEs</h3>
-<ul>
-<li>Vlisco</li>
-<li>EnhanceThat</li>
-<li>Vodde</li>
-<li>Fashion Tech Farm</li>
-<li>Modint</li>
-<li>Hollanders Printing Solutions</li>
-<li>NewTexEco Partners</li>
-<li>Stichting TexPlus</li>
-<li>United Repair Centre</li>
-<li>VNYX</li>
-<li>NXP Semiconductors</li>
-</ul>
-</div>
-</div>
-<p class="section-note">Supported by <a href="https://www.clicknl.nl/en/" target="_blank" rel="noopener">CLICKNL</a>.</p>
-</div>
-</section>
-
 <section class="partners" id="join">
 <div class="container">
 <h2>Take part</h2>

@@ -14,6 +14,7 @@ permalink: /ai/
 <h2>On this website</h2>
 <ul>
 <li>No AI system talks to you or makes decisions about you on this site. There is no chatbot, and nothing you send through the <a href="{{ '/join/' | relative_url }}">join form</a> is scored or sorted by AI: the TOS13 team reads every response.</li>
+<li>On the <a href="{{ '/strategies/' | relative_url }}">strategy map</a>, the lists of organisations already doing each strategy are proposed by Cloé (AI), the orchestration assistant built in Encode, from the TELL company data and public sources. A person on the TOS13 team checks every entry and its source before it is published.</li>
 <li>Parts of this site's text and code were drafted with AI tools. The TOS13 team reviewed everything before it was published and is responsible for it.</li>
 </ul>
 

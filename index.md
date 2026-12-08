@@ -287,6 +287,7 @@ layout: default
 </div>
 </div>
 <p class="section-note">Local, regional and national investment pull in one direction.</p>
+<p class="section-note">Which strategies does the sector already use, and where? Explore the <a href="{{ '/strategies/' | relative_url }}">strategy map</a>.</p>
 </div>
 </section>
 

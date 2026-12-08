@@ -1,0 +1,1554 @@
+{
+"cards": [
+{
+"n": "Digital Worlds",
+"u": "https://circularloopholes.net/category/digitalization/Digital%20Worlds.html",
+"p": "D",
+"d": "Digital worlds merge virtual platforms where creators trade digital clothing and fabric patterns (often as NFTs), blending fashion and gaming for avatar customization and immersive experiences. The goal is innovation, waste reduction, and new creative avenues, with fashion brands, designers, and tech firms like DressX and The Fabricant lead this innovation.",
+"v": "How can digital fashion platforms boost creativity and help the environment in Fashion?",
+"h": "What role do NFTs and other unique identifiers play in transforming the fashion and design industries, especially in virtual and gaming worlds?",
+"x": 0.5253000259399414,
+"y": 0.43630000948905945,
+"k": 4,
+"nb": [
+[
+1,
+0.83
+],
+[
+23,
+0.64
+],
+[
+3,
+0.59
+],
+[
+5,
+0.59
+]
+],
+"id": "digital-worlds"
+},
+{
+"n": "Virtual Fashion",
+"u": "https://circularloopholes.net/category/digitalization/Virtual%20Fashion.html",
+"p": "D",
+"d": "Making virtual clothing and textiles (in programs like Clo3D, Browzwear, Blender, or Optitex Lectra) can facilitate fitting, sharing, or entirely digital fashion. Fewer physical garments are needed, and users can even wear the garments digitally.",
+"v": "How can creating clothes digitally on a computer change the way we wear and share fashion?",
+"h": "In what ways can virtual fashion and textiles be better than traditional methods in design, production, fitting, and use?",
+"x": 0.5741999745368958,
+"y": 0.48190000653266907,
+"k": 4,
+"nb": [
+[
+0,
+0.83
+],
+[
+5,
+0.71
+],
+[
+30,
+0.64
+],
+[
+45,
+0.58
+]
+],
+"id": "virtual-fashion"
+},
+{
+"n": "Digital Twin",
+"u": "https://circularloopholes.net/category/digitalization/Digital%20Twin.html",
+"p": "D",
+"d": "A digital twin is a digital model of a physical product, process, or system. In fashion, this could mean a detailed, dynamic 3D model (or, more often, a data model) of a garment, factory, store, entire value chain, and/or the interaction of many value chains. This helps us understand how product/service eco-systems are working at a practical level.",
+"v": "How can making a virtual copy of clothes or factories help us understand and improve fashion production?",
+"h": "How can the use of digital twins in fashion ecosystem improve efficiency, sustainability and collaboration?",
+"x": 0.4593000113964081,
+"y": 0.2554999887943268,
+"k": 4,
+"nb": [
+[
+7,
+0.61
+],
+[
+26,
+0.53
+],
+[
+3,
+0.52
+],
+[
+46,
+0.51
+]
+],
+"id": "digital-twin"
+},
+{
+"n": "Digital Production",
+"u": "https://circularloopholes.net/category/digitalization/Digital%20Production.html",
+"p": "D",
+"d": "Advanced digital manufacturing technologies such as 3D printing and computer-controlled machines (spinning, cutting, sewing, knitting, weaving, dyeing, pressing, coating, logistics) streamline the fashion process, enabling innovative and sustainable textile creation and modification.",
+"v": "How can new machines and technology like 3D printers change the way clothes are made and worn?",
+"h": "How can advancements in digital manufacturing technologies revolutionize the fashion ecosystem workflows and value chains?",
+"x": 0.5070000290870667,
+"y": 0.33709999918937683,
+"k": 4,
+"nb": [
+[
+7,
+0.8
+],
+[
+23,
+0.66
+],
+[
+0,
+0.59
+],
+[
+2,
+0.52
+]
+],
+"id": "digital-production"
+},
+{
+"n": "Personalisation",
+"u": "https://circularloopholes.net/category/digitalization/Personalisation.html",
+"p": "D",
+"d": "Digital Manufacturing allows for the creation of custom-fit clothes and a personalized fashion experience using data from social media, 3D scanners, and online profiles. These can be tailored to fit the wearer's body size, personal style, social role, or wardrobe needs.",
+"v": "How can we use information about people to make clothes that fit them perfectly?",
+"h": "What information from data sources can be used to make clothing and textiles that match personal preferences and needs? What are the risks of using that data?",
+"x": 0.7893000245094299,
+"y": 0.9932000041007996,
+"k": 5,
+"nb": [
+[
+8,
+0.72
+],
+[
+6,
+0.67
+],
+[
+10,
+0.61
+],
+[
+49,
+0.55
+]
+],
+"id": "personalisation"
+},
+{
+"n": "AR Try On",
+"u": "https://circularloopholes.net/category/digitalization/AR%20try-on.html",
+"p": "D",
+"d": "Augmented Reality (AR) for clothing and textiles can bridge the gap between digital and physical retail by using phones, VR and computer cameras to create a realistic virtual representation of a product over the users body in real-time for physical and digital fashion.",
+"v": "How can using Augmented Reality (like trying on clothes with your phone) make fashion more fun and useful?",
+"h": "What are the potential benefits and challenges of implementing Augmented Reality technology in the fashion manufacturing, retail, use, or recycling?",
+"x": 0.49630001187324524,
+"y": 0.5166000127792358,
+"k": 4,
+"nb": [
+[
+1,
+0.71
+],
+[
+0,
+0.59
+],
+[
+11,
+0.57
+],
+[
+10,
+0.5
+]
+],
+"id": "ar-try-on"
+},
+{
+"n": "Data Science, Artificial Intelligence, and Machine Learning (DS, AI, and ML)",
+"u": "https://circularloopholes.net/category/digitalization/DS%20AI%20ML.html",
+"p": "D",
+"d": "DS, AI and ML play a crucial role in Fashion ecosystem processes. From image generation for design, user profile creation, business systems, and production optimization; DS, AI and ML have been a powerful tool. It can even support sustainability by analyzing images of what you wear understand what is in your wardrobe to helps companies understand what to make or connect you with existing items.",
+"v": "How can DS, AI and ML help make fashion more eco-friendly and reduce waste?",
+"h": "How can DS, AI and ML predict demand for sustainable fashion, cut waste in production, and boost eco-friendly material use?",
+"x": 0.8282999992370605,
+"y": 0.934499979019165,
+"k": 5,
+"nb": [
+[
+8,
+0.68
+],
+[
+4,
+0.67
+],
+[
+10,
+0.49
+],
+[
+23,
+0.49
+]
+],
+"id": "ds-ai-ml"
+},
+{
+"n": "Blockchain and Unique ID technologies",
+"u": "https://circularloopholes.net/category/digitalization/Blockchain%20and%20Unique%20ID%20technologies.html",
+"p": "D",
+"d": "Tracking every garment and who is wearing it is a complex process. Web3 uses Blockchain technology to create decentralized systems that log data about the life-cycles without central authorities, promoting stakeholder empowerment.",
+"v": "How can blockchain technology help track and trace garments, ensuring fairness throughout the fashion value chain?",
+"h": "How can blockchain and decentralized technologies be integrated into the fashion ecosystem, and what impact will transparent ownership have on fashion ecosystems?",
+"x": 0.5400999784469604,
+"y": 0.28189998865127563,
+"k": 4,
+"nb": [
+[
+3,
+0.8
+],
+[
+35,
+0.67
+],
+[
+2,
+0.61
+],
+[
+32,
+0.47
+]
+],
+"id": "blockchain-and-unique-id-technologies"
+},
+{
+"n": "Tecnographic Web-Tracking",
+"u": "https://circularloopholes.net/category/digitalization/Tecnographic%20Web-Tracking.html",
+"p": "D",
+"d": "Everything we do on the internet creates information that is recorded and often retained as data. Digitalizing fashion and textile processes over the internet creates new opportunities for data science. Small data about the time, place, and frequency of interactions can tell us many things about the stakeholders and our business model.",
+"v": "How can people's information from the internet help us make it more sustainable?",
+"h": "How can data collected from stakeholders digital activites be leveraged to create circular fashion systems and comply with new EU reporting requirements like CSRD?",
+"x": 0.7389000058174133,
+"y": 0.9434000253677368,
+"k": 5,
+"nb": [
+[
+4,
+0.72
+],
+[
+49,
+0.69
+],
+[
+6,
+0.68
+],
+[
+10,
+0.64
+]
+],
+"id": "tecnographic-web-tracking"
+},
+{
+"n": "Digital Product Passports",
+"u": "https://circularloopholes.net/category/digitalization/Digital%20Product%20Passports.html",
+"p": "D",
+"d": "Digital Product Passports provide transparency on garment origins, including material sources, environmental impact (water, energy, carbon), and manufacturing locations, facilitating transparent information practices.",
+"v": "How can tracking where and how clothes are made help us recycle and reuse them better?",
+"h": "How can the implementation of Digital Product Passports enhance trackability and traceability of garment life-cycles, supporting the transition to a circularity?",
+"x": 0.0,
+"y": 0.6241999864578247,
+"k": 0,
+"nb": [
+[
+18,
+0.83
+],
+[
+13,
+0.81
+],
+[
+25,
+0.5
+],
+[
+5,
+0.5
+]
+],
+"id": "digital-product-passports"
+},
+{
+"n": "Wear and Tear",
+"u": "https://circularloopholes.net/category/digitalization/Wear%20and%20tear.html",
+"p": "D",
+"d": "As worn garments come back to the brand under the EPR, wear and tear on these clothes can provide valuable data about use, consumption, and the wearer's habits. For example, an iPhone has a 3D scanner that can scan your garment and compare it to the original factory scan to see what has changed.",
+"v": "How can we set up places to fix and repair clothes that look at how jeans age and wear out?",
+"h": "How can integrating wear and repair photos help businesses promote sustainability, repairability and circularity? What are the initial challenges in implementing such systems?",
+"x": 0.675599992275238,
+"y": 1.0,
+"k": 5,
+"nb": [
+[
+49,
+0.66
+],
+[
+8,
+0.64
+],
+[
+4,
+0.61
+],
+[
+19,
+0.52
+]
+],
+"id": "wear-and-tear"
+},
+{
+"n": "Advanced Sorting Technologies",
+"u": "https://circularloopholes.net/category/digitalization/Advanced%20sorting%20technologies.html",
+"p": "D",
+"d": "Sorting clothes for reuse and recycling is a difficult process, often with more than 300 categories. New technologies like visual identification AI can be used to help sorters identify and sort materials into recycling and reuse by material and brand. Using phone cameras, wearers could be encouraged to dispose their clothes at an optimal time.",
+"v": "How can using new technology to sort and recycle clothes make recycling easier and better?",
+"h": "How can visual identification technologies improve the fashion ecosystem processes and encourage sustainable behavior?",
+"x": 0.2840000092983246,
+"y": 0.8783000111579895,
+"k": 0,
+"nb": [
+[
+12,
+0.59
+],
+[
+5,
+0.57
+],
+[
+45,
+0.53
+],
+[
+22,
+0.52
+]
+],
+"id": "advanced-sorting-technologies"
+},
+{
+"n": "Biobased Materials",
+"u": "https://circularloopholes.net/category/sustainability/Biobased%20Materials.html",
+"p": "S",
+"d": "Biobased materials are considered sustainable depending on many factors, including recyclability and how they are made and how they can rejuvenate clothing. Biomaterials are considered circular when they can decompose into the ecosystem or can be easily recycled/reused.",
+"v": "How can you change to a biobased materials?",
+"h": "How can you create a system that restores clothing in use by biorejuvinating the material or coating?",
+"x": 0.26170000433921814,
+"y": 0.8076000213623047,
+"k": 0,
+"nb": [
+[
+22,
+0.88
+],
+[
+11,
+0.59
+],
+[
+39,
+0.57
+],
+[
+25,
+0.56
+]
+],
+"id": "biobased-materials"
+},
+{
+"n": "Closed Loop Water and Renewable Energy",
+"u": "https://circularloopholes.net/category/sustainability/Closed%20Loop%20Water%20and%20Renewable%20Energy.html",
+"p": "S",
+"d": "Closed-loop water systems recycle and reuse water in production and use, conserving resources and pollution. Renewable energy uses sources like solar or wind power, reducing fossil fuel use and environmental impact.",
+"v": "How can reusing water and using renewable energy like solar help make fashion better?",
+"h": "How can the integration of closed loop water systems and renewable energy sources in the fashion ecosystem contribute to sustainable production practices and reduce environmental impact?",
+"x": 0.0340999998152256,
+"y": 0.6819000244140625,
+"k": 0,
+"nb": [
+[
+9,
+0.81
+],
+[
+18,
+0.75
+],
+[
+25,
+0.74
+],
+[
+22,
+0.44
+]
+],
+"id": "closed-loop-water-and-renewable-energy"
+},
+{
+"n": "Collaborative Consumption",
+"u": "https://circularloopholes.net/category/sustainability/Collaborative%20consumption.html",
+"p": "S",
+"d": "In collaborative consumption, users minimize the negative impact by sharing, swapping and exchanging clothes. This extends the use phase of garments and reduces the need for new clothing. Companies can engage resale, rental and remake platforms to reduce the overall consumption.",
+"v": "How could you share your wardrobe with someone else?",
+"h": "What kind of services could you provide to promote this alternative business model?",
+"x": 0.4916999936103821,
+"y": 0.056699998676776886,
+"k": 7,
+"nb": [
+[
+28,
+0.97
+],
+[
+37,
+0.5
+],
+[
+39,
+0.46
+],
+[
+30,
+0.45
+]
+],
+"id": "collaborative-consumption"
+},
+{
+"n": "Design for Repairability (DfR)",
+"u": "https://circularloopholes.net/category/sustainability/Design%20for%20Repairability.html",
+"p": "S",
+"d": "Making somthing that it is easy to repair is an artform. Extended Producer Responsibility (EPR) requires repair (or recycling) of garments by the brand who sold it. Designing for the repair of the garment from the beginning makes the process easier and reuse/resale possible.",
+"v": "What can you change in your current clothing to make it more repairable?",
+"h": "How can you Design for Repair (DfR) in a circular process? How might that change if seven years pass for the garment to go back to the company?",
+"x": 0.5220999717712402,
+"y": 0.9460999965667725,
+"k": 5,
+"nb": [
+[
+19,
+0.94
+],
+[
+49,
+0.74
+],
+[
+16,
+0.59
+],
+[
+10,
+0.51
+]
+],
+"id": "design-for-repairability"
+},
+{
+"n": "Design for Disassembly (DfD)",
+"u": "https://circularloopholes.net/category/sustainability/Design%20for%20disassembly.html",
+"p": "S",
+"d": "DfD requires designing the recycling phase while designing the garment product or system. Thingking about the End-of-lives first improves the chances of the textile being recycled or upcycled instead of being trashed. Melting stitching yarns and hand removable metal findings are examples.",
+"v": "What could be changed in your project to enable disassembly?",
+"h": "What technologies can be used to make it easier to disassemble your product and salvage the materials?",
+"x": 0.4408999979496002,
+"y": 0.769599974155426,
+"k": 2,
+"nb": [
+[
+20,
+0.87
+],
+[
+19,
+0.6
+],
+[
+39,
+0.59
+],
+[
+15,
+0.59
+]
+],
+"id": "design-for-disassembly"
+},
+{
+"n": "EcoDesign",
+"u": "https://circularloopholes.net/category/sustainability/EcoDesign.html",
+"p": "S",
+"d": "EcoDesign is a design approach that considers the entire life cycle of a product, from its conception to the end of its useful life, with the aim of minimising waste and environmental impact, EcoDesign includes a synthesis of innovative design strategies, sustainable material choices, and comprehensive end-of-lives management.",
+"v": "How can you ensure that a T-shirt is environmentally friendly and does not harm the environment during design, production, use and when you no longer need it?",
+"h": "What stratagies are needed to ensure an approach that considers entire life-cycles of a product?",
+"x": 0.19599999487400055,
+"y": 0.6215999722480774,
+"k": 2,
+"nb": [
+[
+42,
+0.75
+],
+[
+44,
+0.69
+],
+[
+18,
+0.62
+],
+[
+25,
+0.56
+]
+],
+"id": "ecodesign"
+},
+{
+"n": "Environmental Accounting",
+"u": "https://circularloopholes.net/category/sustainability/Environmental%20Accounting.html",
+"p": "S",
+"d": "Recording a comprehensive set of environmental indicators, such as water, energy, carbon, chemicals, land use, air pollution. This will pave the way for CSRD compliance and needs to be developed to assess the impact of product service lifetimes.",
+"v": "What information do you need (including from suppliers) to understand how many resources are used?",
+"h": "Does a Life Cycle Analyses of environmental accounting support the adoption of new materials compared to mainstream or curent practices?",
+"x": 0.08100000023841858,
+"y": 0.6128000020980835,
+"k": 0,
+"nb": [
+[
+9,
+0.83
+],
+[
+13,
+0.75
+],
+[
+42,
+0.74
+],
+[
+17,
+0.62
+]
+],
+"id": "environmental-accounting"
+},
+{
+"n": "Extended Producer Responsibility (EPR)",
+"u": "https://circularloopholes.net/category/sustainability/Extended%20Producer%20Responsibility",
+"p": "S",
+"d": "EPR requirements ensure that producers are responsible for post use waste and recycling as well as pre-consumer waste (unsold production). When done using a product, users take them back to the place they were purchased for reuse and recycling. To close the loop and reduce this fiscal load, companies need to devise processes that facilitate repair, re-use and recycling of their products from the beginning.",
+"v": "How would you reuse the materials of the things that you make?",
+"h": "How can you create long use materials that are easy to recycle when they return to you, often seven years from now?",
+"x": 0.4957999885082245,
+"y": 0.8970000147819519,
+"k": 5,
+"nb": [
+[
+15,
+0.94
+],
+[
+49,
+0.65
+],
+[
+16,
+0.6
+],
+[
+10,
+0.52
+]
+],
+"id": "extended-producer-responsibility"
+},
+{
+"n": "Post-Use Materials",
+"u": "https://circularloopholes.net/category/sustainability/Post-use%20materials.html",
+"p": "S",
+"d": "Post-use materials are textiles and garments that have finished their initial use. These textiles are recycled or upcycled to create new products, promoting a circular economy.",
+"v": "How can we use old clothes and materials to make new things instead of throwing them away?",
+"h": "What are the challenges and opportunities associated with integrating post-use materials into new fashion products, and how can designers overcome these to support a circular economy?",
+"x": 0.42640000581741333,
+"y": 0.7178000211715698,
+"k": 2,
+"nb": [
+[
+16,
+0.87
+],
+[
+39,
+0.63
+],
+[
+44,
+0.63
+],
+[
+47,
+0.51
+]
+],
+"id": "post-use-materials"
+},
+{
+"n": "Regenerative Fashion",
+"u": "https://circularloopholes.net/category/sustainability/Regenerative%20Fashion.html",
+"p": "S",
+"d": "Regeneration embodies practices that give back to people and planet. Examples include cultivating bioregional materials using crop rotation and intercropping to improve soil health. Another example is creating product-services that embody indigenous or ancestral knowledge (such as ways of making, materiality, and land management practices) directly with people from those communities, providing meaningful work.",
+"v": "How do you make clothing that makes another system better?",
+"h": "What does your system look like from ground to wardrobe and back again?",
+"x": 0.6446999907493591,
+"y": 0.6539999842643738,
+"k": 6,
+"nb": [
+[
+26,
+0.75
+],
+[
+39,
+0.66
+],
+[
+40,
+0.6
+],
+[
+25,
+0.5
+]
+],
+"id": "regenerative-fashion"
+},
+{
+"n": "Sustainable Packaging",
+"u": "https://circularloopholes.net/category/sustainability/Sustainable%20Packaging.html",
+"p": "S",
+"d": "Alternative solutions for packaging including biobased or recycled materials, increase the reuse of packaging, while minimizing the impact for example by reducing the amount and impact of packaging used.",
+"v": "How can you make packaging that creates less waste?",
+"h": "How can you change your logistics in terms of procurement or packaging processes?",
+"x": 0.1923999935388565,
+"y": 0.8105999827384949,
+"k": 0,
+"nb": [
+[
+12,
+0.88
+],
+[
+25,
+0.62
+],
+[
+11,
+0.52
+],
+[
+47,
+0.51
+]
+],
+"id": "sustainable-packaging"
+},
+{
+"n": "Waste Reduction",
+"u": "https://circularloopholes.net/category/sustainability/Waste%20reduction.html",
+"p": "S",
+"d": "Waste is generated in multiple stages during the loopholes process: cutting, sewing, dyeing, finishing, washing, and more. Strategies like Zero Waste Pattern Cutting limit waste from the process.",
+"v": "How can you design clothing that minimizes waste from the outset of the design process?",
+"h": "Which step in the value chain is generating most waste and how can you minimize the waste?",
+"x": 0.43779999017715454,
+"y": 0.3894999921321869,
+"k": 4,
+"nb": [
+[
+3,
+0.66
+],
+[
+0,
+0.64
+],
+[
+6,
+0.49
+],
+[
+17,
+0.43
+]
+],
+"id": "waste-reduction"
+},
+{
+"n": "Co-Design",
+"u": "https://circularloopholes.net/category/engagement/Co-design.html",
+"p": "E",
+"d": "Co-Design refers to the collaborative principles and practices that actively involve other people (stakeholders) in the process. Co-Design emphasizes inclusivity, transparency, and shared decision-making through participatory models that seek to reshape the traditional top-down approaches of the fashion industry.",
+"v": "How can you involve your friends or family when making decisions about what to wear?",
+"h": "How would you make a system that allows all the stakeholders to be part of the Design process?",
+"x": 0.8723999857902527,
+"y": 0.2782999873161316,
+"k": 1,
+"nb": [
+[
+32,
+0.82
+],
+[
+27,
+0.64
+],
+[
+36,
+0.63
+],
+[
+29,
+0.45
+]
+],
+"id": "co-design"
+},
+{
+"n": "Considering More-than-Human Ecosystems",
+"u": "https://circularloopholes.net/category/engagement/Considering%20More-than-Human%20Ecosystems.html",
+"p": "E",
+"d": "Considering non-humans in fashion ecosystems emphasizes the impact on the environment from the point of view of materials, production, supply chain, and ecology. The aim is to minimize environmental harm and conserve resources.",
+"v": "What non-humans like insects, water systems or animals are affected by your whole process?",
+"h": "What more-than human ecosystems does your practice impact? How can you consider these ecosystems for mutual, regenerative, or sustainable benefits?",
+"x": 0.10790000110864639,
+"y": 0.7257999777793884,
+"k": 0,
+"nb": [
+[
+13,
+0.74
+],
+[
+22,
+0.62
+],
+[
+18,
+0.61
+],
+[
+26,
+0.58
+]
+],
+"id": "considering-more-than-human-ecosystems"
+},
+{
+"n": "Fair Labor Practices",
+"u": "https://circularloopholes.net/category/engagement/Fair%20labor%20practices.html",
+"p": "E",
+"d": "Industry 5.0 seeks a transition towards sustainable, human-centric and resilient industries. In this, workers should be paid fair wages, have safe working conditions, and not be subjected to exploitation or abuse.",
+"v": "Are your workers treated well? What about the companies you work with?",
+"h": "Are there any points in the supply chain where it is unclear how workers are being treated? What steps would you have to take in order to improve these points?",
+"x": 0.650600016117096,
+"y": 0.7089999914169312,
+"k": 6,
+"nb": [
+[
+21,
+0.75
+],
+[
+25,
+0.58
+],
+[
+39,
+0.56
+],
+[
+2,
+0.53
+]
+],
+"id": "fair-labor-practices"
+},
+{
+"n": "Feedback Loops",
+"u": "https://circularloopholes.net/category/engagement/Feedback%20Loops.html",
+"p": "E",
+"d": "Collecting and making sense of stakeholder feedback is critical for businesses that wish to make improvements based on what their stakeholders (such as users) need.",
+"v": "What stakeholder feedback is essential to your organization?",
+"h": "How could digital technologies support and incentivize stakeholders to be willing to share feedback?",
+"x": 0.8628000020980835,
+"y": 0.364300012588501,
+"k": 1,
+"nb": [
+[
+36,
+0.88
+],
+[
+38,
+0.77
+],
+[
+24,
+0.64
+],
+[
+32,
+0.62
+]
+],
+"id": "feedback-loops"
+},
+{
+"n": "Fluid Fashion Consumption",
+"u": "https://circularloopholes.net/category/engagement/Fluid%20fashion%20consumption.html",
+"p": "E",
+"d": "Fluid fashion consumption promotes reimagining ownership and embracing innovative models like renting, borrowing, swapping, and sharing items.",
+"v": "How can you share clothing with others in a way you are comfortable with?",
+"h": "How can your business model incorporate building community, extending garment life and/or facilitate user interaction?",
+"x": 0.4341999888420105,
+"y": 0.0729999989271164,
+"k": 7,
+"nb": [
+[
+14,
+0.97
+],
+[
+37,
+0.48
+],
+[
+30,
+0.45
+],
+[
+39,
+0.44
+]
+],
+"id": "fluid-fashion-consumption"
+},
+{
+"n": "Local Community",
+"u": "https://circularloopholes.net/category/engagement/Local%20Community.html",
+"p": "E",
+"d": "Employing and/or involving local communities in processes like designing and manufacturing often leads to positive benefits for the company, environment, and society.",
+"v": "Who are (part of) your local communities (residents, artisans, designers, and businesses)?",
+"h": "Are there processes that, if done by local community stakeholders, could bring value to your company as well as the local community?",
+"x": 1.0,
+"y": 0.15539999306201935,
+"k": 3,
+"nb": [
+[
+33,
+0.71
+],
+[
+41,
+0.58
+],
+[
+36,
+0.56
+],
+[
+0,
+0.52
+]
+],
+"id": "local-community"
+},
+{
+"n": "Open Source Co-Production",
+"u": "https://circularloopholes.net/category/engagement/Open%20Source%20Co-Production.html",
+"p": "E",
+"d": "Instead of copyright, licences like Open Source creative commons empower co-production allows global communities to share knowledge and collaborate, accelerating innovation and enhancing fashion sustainability through collective learning. 3D printable fashion is an example.",
+"v": "How can sharing knowledge and ideas freely, with others help us create better fashion together?",
+"h": "What types of knowledge and processes can be shared through open-source licenses to facilitate collaborative innovation in fashion production and use?",
+"x": 0.6983000040054321,
+"y": 0.5091000199317932,
+"k": 6,
+"nb": [
+[
+1,
+0.64
+],
+[
+45,
+0.62
+],
+[
+40,
+0.58
+],
+[
+0,
+0.55
+]
+],
+"id": "open-source-co-production"
+},
+{
+"n": "Refreshing Roles",
+"u": "https://circularloopholes.net/category/engagement/Refreshing%20Roles.html",
+"p": "E",
+"d": "For organizations to grow and change it is important to reorganize task into engaging positions that attract talent and keep good employees connected. This helps organizations address emerging needs, adapt to shifting market dynamics, adopt technological advancements, and evolve with challenges and opportunities.",
+"v": "Which tasks are most important in your organization?",
+"h": "What new tasks will need to be added, and how could you integrate these tasks over existing and new roles to keep people engaged?",
+"x": 0.9785000085830688,
+"y": 0.6394000053405762,
+"k": 2,
+"nb": [
+[
+43,
+0.88
+],
+[
+47,
+0.66
+],
+[
+40,
+0.52
+],
+[
+38,
+0.44
+]
+],
+"id": "refreshing-roles"
+},
+{
+"n": "Shared Governance",
+"u": "https://circularloopholes.net/category/engagement/Shared%20Governance.html",
+"p": "E",
+"d": "Shared governance models split the responsibility and accountability of an organization with stakeholders across the value chain. Shared Governance ensures an inclusive approach to decision-making and management, but collaboration between stakeholders is needed.",
+"v": "Who makes the decisions in your organization? Who is impacted by the decisions that are made and how can you involve them in the decision-making process?",
+"h": "How can you add more stakeholders from your value chain to your current decision-making process?",
+"x": 0.8069999814033508,
+"y": 0.25360000133514404,
+"k": 1,
+"nb": [
+[
+24,
+0.82
+],
+[
+35,
+0.67
+],
+[
+27,
+0.62
+],
+[
+36,
+0.61
+]
+],
+"id": "shared-governance"
+},
+{
+"n": "Social Responsibility",
+"u": "https://circularloopholes.net/category/engagement/Social%20Responsibility.html",
+"p": "E",
+"d": "Social Responsibility is the commitment to act ethically and contribute to economic, social, and environmental well-being. It includes upholding ethical conduct, promoting sustainability, engaging with communities, ensuring economic accountability, and adhering to legal compliance.",
+"v": "How is your organization impacting society and the environment?",
+"h": "How could you change your practice to ensure a positive impact on the society and environment?",
+"x": 0.989300012588501,
+"y": 0.0885000005364418,
+"k": 3,
+"nb": [
+[
+41,
+0.84
+],
+[
+34,
+0.8
+],
+[
+29,
+0.71
+],
+[
+48,
+0.56
+]
+],
+"id": "social-responsibility"
+},
+{
+"n": "Socioeconomic and Governmental Factors",
+"u": "https://circularloopholes.net/category/engagement/Socioeconomic%20and%20Governmental%20Factors.html",
+"p": "E",
+"d": "New laws, regulations, social beliefs and societal costs (like inflation) play a crucial role in influencing sustainability and technolpgy practices in the fashion industry. Systemic change influences how society works and drives organizational change.",
+"v": "Which new laws and regulations will impact sustainability and technology practices in fashion?",
+"h": "How do economic and legislative factors influence fashion consumption and use?",
+"x": 0.9487000107765198,
+"y": 0.03009999915957451,
+"k": 3,
+"nb": [
+[
+33,
+0.8
+],
+[
+41,
+0.78
+],
+[
+48,
+0.67
+],
+[
+46,
+0.47
+]
+],
+"id": "socioeconomic-and-governmental-factors"
+},
+{
+"n": "Strategic Partnership",
+"u": "https://circularloopholes.net/category/engagement/Strategic%20partnerships.html",
+"p": "E",
+"d": "Strategic partners are the stakeholdes that impact your value proposition and value chain. The level of dependency can be high or low, balanced or unbalanced.",
+"v": "Who are your strategic partners and why do you choose them? Are your users strategic partners?",
+"h": "What new partners would you need in your organization to enable circularity? (e.g. textile recycling)",
+"x": 0.6913999915122986,
+"y": 0.18809999525547028,
+"k": 1,
+"nb": [
+[
+32,
+0.67
+],
+[
+7,
+0.67
+],
+[
+37,
+0.65
+],
+[
+46,
+0.59
+]
+],
+"id": "strategic-partnerships"
+},
+{
+"n": "Users as Stakeholders",
+"u": "https://circularloopholes.net/category/engagement/Users%20as%20Stakeholders.html",
+"p": "E",
+"d": "Encouraging users to be active stakeholders in the fashion ecosystem empowers them and leads to more customer-centric, sustainable offerings.",
+"v": "In what governence, design, production and use processes could you involve users?",
+"h": "What technologies could enable users to engage with your current processes? How would that change those processes?",
+"x": 0.9315000176429749,
+"y": 0.34380000829696655,
+"k": 1,
+"nb": [
+[
+27,
+0.88
+],
+[
+38,
+0.63
+],
+[
+24,
+0.63
+],
+[
+32,
+0.61
+]
+],
+"id": "users-as-stakeholders"
+},
+{
+"n": "Building Product-Service Ecosystems",
+"u": "https://circularloopholes.net/category/business/Building%20Product-Service%20Ecosystems.html",
+"p": "B",
+"d": "An ecosystem is composed of a range of companies, organizations, governments and other systems that support each other. This could be companies who provide yarn, textile (finished goods), confectioning, retail, brand, recycler, or legislators and the users themselves. Large companies silos are often ecosystems within themselves.",
+"v": "How can you change (add or subtract) partners to make your product-service ecosystem more circular?",
+"h": "How can you engage the user or government to extend your ecosystem and be more circular?",
+"x": 0.628000020980835,
+"y": 0.1462000012397766,
+"k": 1,
+"nb": [
+[
+35,
+0.65
+],
+[
+38,
+0.52
+],
+[
+14,
+0.5
+],
+[
+28,
+0.48
+]
+],
+"id": "building-product-service-ecosystems"
+},
+{
+"n": "Circular Loyalty Loops",
+"u": "https://circularloopholes.net/category/business/Circular%20Loyalty%20Loops.html",
+"p": "B",
+"d": "Circular Marketing goes beyond convincing people to buy and includes supporting life-cycle activities (like repair events, information exchange, or reuse suggesttions) that reinforce sharing and community building.",
+"v": "Which marketing activities could you develop aimed at creating collective experiences through sharing for the users, and other stakeholders?",
+"h": "How can you communicate the importance of circularity to encourage user loyalty without it being marketing?",
+"x": 0.8629999756813049,
+"y": 0.43689998984336853,
+"k": 1,
+"nb": [
+[
+45,
+0.79
+],
+[
+27,
+0.77
+],
+[
+36,
+0.63
+],
+[
+49,
+0.52
+]
+],
+"id": "circular-loyalty-loops"
+},
+{
+"n": "Circular Revenue Model",
+"u": "https://circularloopholes.net/category/business/Circular%20Revenue%20Model.html",
+"p": "B",
+"d": "Circular revenue models focus on generating income in ways that promote sustainability, such as through recycling, upcycling, and reusing materials. This includes traditional models like direct sales and innovative approaches like subscription services and digital platforms, aligning with sustainable practices.",
+"v": "How can fashion companies make money while also helping the environment by reusing and recycling?",
+"h": "What are the key components of circular revenue models in the fashion system, and how can they be implemented to drive sustainability and profitability?",
+"x": 0.5360000133514404,
+"y": 0.6844000220298767,
+"k": 2,
+"nb": [
+[
+21,
+0.66
+],
+[
+20,
+0.63
+],
+[
+16,
+0.59
+],
+[
+12,
+0.57
+]
+],
+"id": "circular-revenue-model"
+},
+{
+"n": "Developing Competencies",
+"u": "https://circularloopholes.net/category/business/Developing%20competencies.html",
+"p": "B",
+"d": "Developing competencies involves identifying, training, and enhancing key skills and knowledge areas vital for the fashion industry, such as circular design, AI trend analysis, sustainable ecosystems, advanced supply chain management, digital marketing, and emerging digital technologies.",
+"v": "Why is it important for people in the fashion ecosystem to keep learning new skills?",
+"h": "How can a systematic approach to competency development enhance organizational performance in your fashion system?",
+"x": 0.7742999792098999,
+"y": 0.6050000190734863,
+"k": 6,
+"nb": [
+[
+21,
+0.6
+],
+[
+30,
+0.58
+],
+[
+43,
+0.58
+],
+[
+31,
+0.52
+]
+],
+"id": "developing-competencies"
+},
+{
+"n": "Economic Resilience",
+"u": "https://circularloopholes.net/category/business/Economic%20resilience.html",
+"p": "B",
+"d": "Companies usually rely on external funding, meaning investments are mostly covered by institutional banks or other investors. However, this makes companies less willing to take risks and more vulnerable (liable) to economic issues.",
+"v": "Can you think of alternative ways of financing entrepreneurial risk (e.g. crowdfunding, or sharing risks with others)?",
+"h": "How has the financial landscape changed in the last few decades, and how does it impact your organization today and in the future?",
+"x": 0.9074000120162964,
+"y": 0.09130000323057175,
+"k": 3,
+"nb": [
+[
+33,
+0.84
+],
+[
+34,
+0.78
+],
+[
+46,
+0.62
+],
+[
+29,
+0.58
+]
+],
+"id": "economic-resilience"
+},
+{
+"n": "Life-Cycle Costing",
+"u": "https://circularloopholes.net/category/business/Life-Cycle%20Costing.html",
+"p": "B",
+"d": "Life-cycle costing (LCC) is an accounting method that considers the total cost of a product throughout its life cycle, from raw material extraction to end-of-lifes disposal. This helps businesses make informed decisions about production, pricing, and sustainability, promoting the use of durable and high-quality products.",
+"v": "Why should we think about all the costs of making, using, and throwing away a product?",
+"h": "How can life cycle costing support sustainability initiatives and improve decision-making in a fashion system?",
+"x": 0.1995999962091446,
+"y": 0.5618000030517578,
+"k": 2,
+"nb": [
+[
+44,
+0.77
+],
+[
+17,
+0.75
+],
+[
+18,
+0.74
+],
+[
+46,
+0.52
+]
+],
+"id": "life-cycle-costing"
+},
+{
+"n": "Market(ing) Opportunities",
+"u": "https://circularloopholes.net/category/business/Market(ing)%20Opportunities.html",
+"p": "B",
+"d": "An important source of revenues (rents) is to find new markets or new ways to present and sell products. This can be the result of new possible applications of existing products and services, but also of new technologies, channels, demographics and/or geographic markets.",
+"v": "Can you think of new uses/markets for your product-service?",
+"h": "How can innovative marketing strategies help sustainable companies enter new markets effectively?",
+"x": 0.9067000150680542,
+"y": 0.6425999999046326,
+"k": 2,
+"nb": [
+[
+31,
+0.88
+],
+[
+47,
+0.79
+],
+[
+40,
+0.58
+],
+[
+38,
+0.5
+]
+],
+"id": "market-ing-opportunities"
+},
+{
+"n": "On Demand Production",
+"u": "https://circularloopholes.net/category/business/On%20demand%20production.html",
+"p": "B",
+"d": "Each phase of the fashion and textile process is often made to a future forecast. On-demand production waits until the order is placed, making the textile or garment to order. This can be done in micro factories geographically close to the user.",
+"v": "How can you help the users see the benefit of waiting a bit longer to receive a product in this age of fast fashion?",
+"h": "How can you shift a company process to be more made-to-order instead of made-to-forecast?",
+"x": 0.2808000147342682,
+"y": 0.5906000137329102,
+"k": 2,
+"nb": [
+[
+42,
+0.77
+],
+[
+17,
+0.69
+],
+[
+20,
+0.63
+],
+[
+16,
+0.57
+]
+],
+"id": "on-demand-production"
+},
+{
+"n": "Person To Person (P2P)",
+"u": "https://circularloopholes.net/category/business/P2P%20(Person%20to%20Person).html",
+"p": "B",
+"d": "Person-to-person sharing moves a garment directly from owner to owner without the need for a company to sort and restore it. For example, P2P platforms such as Vinted encourage users to sell their clothing directly to other users.",
+"v": "What do you like and dislike about reselling fashion directly between users?",
+"h": "Can you make a system where a garment is moved into its second or third life directly between users, where the owners remain anonymous?",
+"x": 0.7872999906539917,
+"y": 0.4544000029563904,
+"k": 1,
+"nb": [
+[
+38,
+0.79
+],
+[
+30,
+0.62
+],
+[
+1,
+0.58
+],
+[
+27,
+0.57
+]
+],
+"id": "p2p-person-to-person"
+},
+{
+"n": "Re-Positioning",
+"u": "https://circularloopholes.net/category/business/Re-positioning.html",
+"p": "B",
+"d": "Price elasticity is what we call the extent to which people react to changes in price. Sometimes changing the prices could lead to a higher economic, but also societal impact (more people using the product/service). Pricing however is a crucial marketing variable that also informs potential users about the quality of the value proposition.",
+"v": "How does circularity affect the price of your product/service?",
+"h": "How do you work with governments, society, academia and companies to re-position a circular sustainable product/service that has a higher price?",
+"x": 0.791700005531311,
+"y": 0.08669999986886978,
+"k": 3,
+"nb": [
+[
+41,
+0.62
+],
+[
+35,
+0.59
+],
+[
+48,
+0.56
+],
+[
+42,
+0.52
+]
+],
+"id": "re-positioning"
+},
+{
+"n": "Technological Dependency",
+"u": "https://circularloopholes.net/category/business/Technological%20Dependency.html",
+"p": "B",
+"d": "A company uses many tools, materials, machines in order to create its products and services. Some of these are however more important than others. That means companies are particularly dependent on them. A problem can arise if one of these become unaccessible as the company becomes dependent.",
+"v": "On which technologies (Tools, Materials, Software, Machines) do you depend on?",
+"h": "What is the impact of the technologies needed for your product-service? Can you find alternatives that are more sustainable?",
+"x": 0.9254999756813049,
+"y": 0.7008000016212463,
+"k": 2,
+"nb": [
+[
+43,
+0.79
+],
+[
+31,
+0.66
+],
+[
+12,
+0.54
+],
+[
+20,
+0.51
+]
+],
+"id": "technological-dependency"
+},
+{
+"n": "Technology Readiness Levels / Society Readiness Levels",
+"u": "https://circularloopholes.net/category/business/Technology%20Readiness%20Levels_Society%20Readiness%20Levels.html",
+"p": "B",
+"d": "Technology Readiness Levels (TRLs) assess the maturity of technologies, while Society Readiness Levels (SRLs) gauge societal acceptance of these technologies. In fashion, these assessments help evaluate the feasibility, scalability, and market adoption of innovations.",
+"v": "How can we tell if a new fashion technology is ready for people to use and like?",
+"h": "How do Technology Readiness Levels (TRLs) and Society Readiness Levels (SRLs) influence the adoption of innovations in the fashion system ?",
+"x": 0.8725000023841858,
+"y": 0.0,
+"k": 3,
+"nb": [
+[
+34,
+0.67
+],
+[
+33,
+0.56
+],
+[
+46,
+0.56
+],
+[
+29,
+0.49
+]
+],
+"id": "technology-readiness-levels-society-readiness-levels"
+},
+{
+"n": "Textile Labelling Requirements (TLR)",
+"u": "https://circularloopholes.net/category/business/Textile%20Labelling%20Requirements.html",
+"p": "B",
+"d": "New laws such as the Textile Labeling Requirements provide information that creates new opportunities for future repair and recycling along with the sharing understanding with all the people involved in the textile process (Stakeholders).",
+"v": "How can you provide clear information for the person who will be repairing or recycling the garment seven years from now?",
+"h": "How can you design a system that allows for future changes within the system (legislation, new materials, prodution processes) that do not exist yet (futureproof)?",
+"x": 0.6182000041007996,
+"y": 0.9458000063896179,
+"k": 5,
+"nb": [
+[
+15,
+0.74
+],
+[
+8,
+0.69
+],
+[
+10,
+0.66
+],
+[
+19,
+0.65
+]
+],
+"id": "textile-labelling-requirements"
+}
+],
+"clusters": [
+{
+"n": "Materials and resource impact",
+"b": "What garments are made of and what making them costs the planet: biobased fibres, water and energy, packaging, impact accounting, and the passports and sorting that trace materials.",
+"coh": 0.44
+},
+{
+"n": "Stakeholders and co-creation",
+"b": "Bringing users, partners and other stakeholders into decisions: co-design, feedback, shared governance, loyalty loops and person-to-person resale.",
+"coh": 0.47
+},
+{
+"n": "Circular products and life-cycle costs",
+"b": "Designing products for a second life and pricing the whole life cycle: disassembly, post-use materials, on-demand production and circular revenue.",
+"coh": 0.42
+},
+{
+"n": "Society, economy and readiness",
+"b": "The wider forces a business sits in: communities, regulation and social belief, financial resilience, pricing and readiness for new technology.",
+"coh": 0.58
+},
+{
+"n": "Virtual and digital making",
+"b": "Making and showing garments in software: virtual fashion, digital worlds, digital twins, AR try-on, digital production and blockchain IDs.",
+"coh": 0.48
+},
+{
+"n": "Wearer data, repair and regulation",
+"b": "Data about the wearer and the worn garment, and the rules that bring garments back: personalisation, AI, web tracking, wear and tear, repair, EPR and labelling.",
+"coh": 0.5
+},
+{
+"n": "Knowledge, labour and regeneration",
+"b": "People and know-how: fair labour, skills, open-source co-production and regenerative practice drawing on local and ancestral knowledge.",
+"coh": 0.48
+},
+{
+"n": "Sharing and swapping",
+"b": "Using garments without owning them alone: collaborative and fluid consumption through renting, swapping and sharing.",
+"coh": 0.97
+}
+],
+"source": {
+"name": "The Loopholes Toolkit",
+"by": "the Transitions project partners",
+"url": "https://circularloopholes.net",
+"license": "CC BY 4.0",
+"retrieved": "2026-12-03"
+},
+"method": "TF-IDF over card name, description and VET/HEI questions; 12-topic LSA; cosine similarity; average-linkage clustering into 8 families; t-SNE layout. Family names are editorial."
+}

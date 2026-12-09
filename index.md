@@ -309,7 +309,7 @@ layout: default
 </li>
 <li>
 <h3>Visit the fieldlab</h3>
-<p>See the demonstrator and machines at the Textile Campus Tilburg as they are built.</p>
+<p>See the demonstrator and machines at the Textile Campus Tilburg as they are built: Bisschop Bekkerslaan 263, 5046 JZ Tilburg.</p>
 </li>
 <li>
 <h3>Read the newsletter</h3>

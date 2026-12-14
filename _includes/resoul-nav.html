@@ -1,0 +1,7 @@
+{%- assign nav = "Call|/resoul/,Roadmap|/resoul/roadmap/,Requirements|/resoul/requirements/,Work packages|/resoul/workpackages/,Partners|/resoul/partners/,Contact|/resoul/contact/" | split: "," %}
+<ul>
+  {%- for item in nav %}
+  {%- assign parts = item | split: "|" %}
+  <li><a href="{{ parts[1] | relative_url }}"{% if page.url == parts[1] %} aria-current="page"{% endif %}>{{ parts[0] }}</a></li>
+  {%- endfor %}
+</ul>

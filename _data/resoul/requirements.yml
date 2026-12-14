@@ -1,4 +1,4 @@
-# The four scope items of the call (rows of the requirements map).
+# The four scope items of the call (rows of the requirements and work package boards).
 # Wording follows the project brief; do not paraphrase without re-checking the call text.
 scope:
   - id: assess
@@ -14,10 +14,4 @@ scope:
     title: "Stakeholder collaboration"
     text: "Develop and test stakeholder collaboration solutions."
 
-# Who covers what. One entry per filled cell; every other cell shows as "Open".
-# `scope` is a scope id above, `category` is a category id in partners.yml.
-# Example:
-#   - scope: methods
-#     category: waste-managers
-#     partner: "Name of the organisation"
-coverage: []   # TODO: fill once partners are confirmed
+# The notes of the requirements board live in _data/resoul/boards/requirements.json.

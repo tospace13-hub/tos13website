@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {%- assign call = site.data.resoul.call %}
+  <title>{{ page.title }} · {{ call.working_title }}</title>
+  <meta name="description" content="{{ page.purpose }}">
+  <!-- Proposal in preparation: kept out of search engines. -->
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}?v=2" sizes="any">
+  <meta name="theme-color" content="#FFF799">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="stylesheet" href="{{ '/assets/css/resoul.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body class="rs rs-full">
+
+  <header class="rs-bar">
+    <p class="site-title"><a href="{{ '/resoul/' | relative_url }}">Re<span class="highlight">Soul</span></a></p>
+    <nav class="rs-nav" aria-label="Main">
+      {% include resoul-nav.html %}
+    </nav>
+  </header>
+
+  <div class="rs-purpose">
+    <h1>{{ page.title }}</h1>
+    <p><strong>Question for this session:</strong> {{ page.purpose }}</p>
+    <p class="rs-outcome"><strong>Leave with:</strong> {{ page.outcome }}</p>
+  </div>
+
+  <main class="board" data-board data-fill id="editor">
+    <div class="board-tools">
+      {%- if page.cols_editable %}
+      <button type="button" id="ed-add-col" class="is-primary">+ {{ page.col_label }}</button>
+      {%- endif %}
+      <button type="button" id="ed-export">Export</button>
+      <button type="button" id="ed-import">Import</button>
+      <button type="button" id="ed-reset">Reset</button>
+      <span id="ed-status" class="ed-status" role="status">Saved in this browser only</span>
+      <span class="board-tools-gap"></span>
+      <button type="button" data-zoom="out" aria-label="Zoom out">&minus;</button>
+      <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+      <button type="button" data-zoom="fit">Fit</button>
+    </div>
+    <div class="board-viewport" tabindex="0" aria-label="{{ page.title }} board. Drag to move, arrow keys also work.">
+      <div class="board-canvas board-canvas--editor"></div>
+    </div>
+  </main>
+  <input type="file" id="ed-file" accept="application/json,.json" hidden>
+  <noscript><p class="rs-noscript">This board needs JavaScript.</p></noscript>
+
+  {{ content }}
+
+  <script src="{{ '/assets/js/resoul-editor.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  <script src="{{ '/assets/js/resoul-board.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+</body>
+</html>

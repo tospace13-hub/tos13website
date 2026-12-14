@@ -1,34 +1,17 @@
 ---
-layout: resoul
+layout: resoul-editor
 title: Partners
 permalink: /resoul/partners/
+purpose: "Which organisations do we need in each stakeholder category the call expects, and who approaches them?"
+outcome: "at least one organisation per category, and a name next to every organisation still to approach."
 ---
-{% assign cats = site.data.resoul.partners.categories %}
-{% assign filled = 0 %}
-{% for c in cats %}{% if c.partners.size > 0 %}{% assign filled = filled | plus: 1 %}{% endif %}{% endfor %}
-<section class="section section--white">
-<div class="container">
-<h1>Partners</h1>
-<p class="section-intro">{{ site.data.resoul.call.consortium }}</p>
-<p class="rs-count"><strong>{{ filled }} of {{ cats | size }}</strong> stakeholder categories filled.</p>
-<ul class="rs-partners">
-{% for c in cats %}
-<li class="{% if c.partners.size > 0 %}is-filled{% else %}is-open{% endif %}">
-<h2>{{ c.name }}</h2>
-{% if c.partners.size > 0 %}
-<span class="status">Filled</span>
-<ul>
-{% for p in c.partners %}
-<li>{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% if p.country %} ({{ p.country }}){% endif %}</li>
-{% endfor %}
-</ul>
-{% else %}
-<span class="status">Open</span>
-<p>No partner yet.</p>
-{% endif %}
-</li>
-{% endfor %}
-</ul>
-<p class="section-note">Entities established in China are not eligible. <a href="{{ '/resoul/contact/' | relative_url }}">Get in touch about an open category.</a></p>
-</div>
-</section>
+<script type="application/json" id="board-config">
+{ "id": "partners", "endpoint": {{ site.resoul_boards_endpoint | jsonify }}, "colsEditable": false,
+  "cols": {{ site.data.resoul.partners.categories | jsonify }},
+  "rows": [
+    { "id": "confirmed", "title": "Confirmed", "text": "Has agreed to join the consortium." },
+    { "id": "talking", "title": "In conversation", "text": "Contact made, not yet agreed." },
+    { "id": "approach", "title": "To approach", "text": "Not yet contacted. Add who will approach them." }
+  ],
+  "published": {{ site.data.resoul.boards.partners | jsonify }} }
+</script>

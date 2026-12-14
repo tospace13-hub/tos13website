@@ -1,0 +1,6 @@
+{
+  "notes": [
+    { "id": "call-opens", "col": "2027-04", "row": "call", "text": "Call opens\n20 April 2027", "locked": true },
+    { "id": "deadline", "col": "2027-09", "row": "call", "text": "Submission deadline\n22 September 2027, 17:00 Brussels time", "locked": true }
+  ]
+}

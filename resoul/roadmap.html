@@ -1,45 +1,14 @@
 ---
-layout: resoul
+layout: resoul-editor
 title: Roadmap
 permalink: /resoul/roadmap/
-board: true
+purpose: "What has to happen, and by when, to submit on 22 September 2027?"
+outcome: "dated milestones for the consortium and the proposal, placed in the month they are due."
 ---
-{% assign rm = site.data.resoul.roadmap %}
-<section class="section section--white rs-board-section">
-<div class="container">
-<h1>Roadmap</h1>
-<p class="section-intro">From now to the submission deadline on 22 September 2027, 17:00 Brussels time. Drag to move around the board; use the buttons or pinch to zoom.</p>
-<ul class="rs-legend">
-<li><span class="note note--fixed">Fixed</span> date set by the call</li>
-<li><span class="note note--todo">TODO</span> placeholder, to be supplied</li>
-</ul>
-</div>
-<div class="board" data-board>
-<div class="board-tools">
-<button type="button" data-zoom="out" aria-label="Zoom out">&minus;</button>
-<button type="button" data-zoom="in" aria-label="Zoom in">+</button>
-<button type="button" data-zoom="fit">Fit</button>
-</div>
-<div class="board-viewport" tabindex="0" aria-label="Roadmap board. Use the arrow keys to move.">
-<div class="board-canvas board-canvas--roadmap" style="--cols: {{ rm.months | size }}">
-<div class="board-corner"></div>
-{% for m in rm.months %}<div class="board-col-head" data-month="{{ m.id }}">{{ m.label }}</div>{% endfor %}
-{% for lane in rm.lanes %}
-<div class="board-row-head">{{ lane.name }}</div>
-{% for m in rm.months %}
-<div class="board-cell" data-month="{{ m.id }}">
-{% assign items = rm.items | where: "lane", lane.id | where: "month", m.id %}
-{% for item in items %}
-<div class="note note--{{ item.kind }}">
-{% if item.kind == "todo" %}<span class="todo-tag">TODO</span>{% endif %}
-<strong>{{ item.title }}</strong>
-{% if item.date %}<span class="note-date">{{ item.date }}</span>{% endif %}
-</div>
-{% endfor %}
-</div>
-{% endfor %}
-{% endfor %}
-</div>
-</div>
-</div>
-</section>
+<script type="application/json" id="board-config">
+{ "id": "roadmap", "endpoint": {{ site.resoul_boards_endpoint | jsonify }}, "colsEditable": false,
+  "cols": {{ site.data.resoul.roadmap.months | jsonify }},
+  "rows": {{ site.data.resoul.roadmap.lanes | jsonify }},
+  "markMonths": true,
+  "published": {{ site.data.resoul.boards.roadmap | jsonify }} }
+</script>

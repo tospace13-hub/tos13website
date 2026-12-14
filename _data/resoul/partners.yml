@@ -1,18 +1,14 @@
 # Stakeholder categories the call expects in the consortium (from the brief).
-# A category shows as "Filled" once it has at least one partner, else "Open".
-# Add partners as:
-#   partners:
-#     - name: "Organisation"
-#       country: "NL"
-#       url: "https://example.org"
+# They are the columns of the requirements and partners boards.
+# Board notes live in _data/resoul/boards/.
 categories:
-  - { id: industry,          name: "Industry",               partners: [] }  # TODO
-  - { id: smes,              name: "SMEs",                   partners: [] }  # TODO
-  - { id: brand-owners,      name: "Brand owners",           partners: [] }  # TODO
-  - { id: producers,         name: "Producers",              partners: [] }  # TODO
-  - { id: retailers,         name: "Retailers",              partners: [] }  # TODO
-  - { id: local-authorities, name: "Local authorities",      partners: [] }  # TODO
-  - { id: waste-managers,    name: "Waste managers",         partners: [] }  # TODO
-  - { id: consumer-orgs,     name: "Consumer organisations", partners: [] }  # TODO
-  - { id: researchers,       name: "Researchers",            partners: [] }  # TODO
-  - { id: ngos,              name: "NGOs",                   partners: [] }  # TODO
+  - { id: industry,          name: "Industry" }
+  - { id: smes,              name: "SMEs" }
+  - { id: brand-owners,      name: "Brand owners" }
+  - { id: producers,         name: "Producers" }
+  - { id: retailers,         name: "Retailers" }
+  - { id: local-authorities, name: "Local authorities" }
+  - { id: waste-managers,    name: "Waste managers" }
+  - { id: consumer-orgs,     name: "Consumer organisations" }
+  - { id: researchers,       name: "Researchers" }
+  - { id: ngos,              name: "NGOs" }

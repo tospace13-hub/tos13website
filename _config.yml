@@ -9,3 +9,8 @@ markdown: kramdown
 # Join form (/join/): URL of the Google Apps Script web app that stores
 # responses. Setup steps: _tools/join-form/README.md
 join_form_endpoint: "https://script.google.com/macros/s/AKfycbxQWnutAX0CyQR58YTotzZSTW0UAMVdOcq8O2ByBHkDvDOawYnSszBbBKQU6ibzoE8L/exec"
+
+# ReSoul boards (/resoul/): URL of the Google Apps Script web app that stores
+# the boards and logs every change. Empty = boards are kept per browser only.
+# Setup steps: _tools/resoul-boards/README.md
+resoul_boards_endpoint: ""

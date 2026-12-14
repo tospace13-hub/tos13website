@@ -10,6 +10,7 @@
     if (!view || !canvas) return;
 
     var MIN = 0.3, MAX = 2;
+    var fill = board.hasAttribute('data-fill');  // full-page editor: the viewport takes the space left
     var s = 1, x = 0, y = 0;
     view.scrollTop = view.scrollLeft = 0;
     board.classList.add('is-live');
@@ -35,7 +36,7 @@
       // Fit the width, but never so small that the notes are unreadable;
       // then size the viewport to the board so no empty space is left.
       s = Math.min(1, Math.max(0.55, view.clientWidth / canvas.offsetWidth));
-      view.style.height = Math.min(canvas.offsetHeight * s, window.innerHeight * 0.7) + 'px';
+      if (!fill) view.style.height = Math.min(canvas.offsetHeight * s, window.innerHeight * 0.7) + 'px';
       x = Math.max(0, (view.clientWidth - canvas.offsetWidth * s) / 2);
       y = 0;
       // On the roadmap, start with the current month in view.
@@ -46,15 +47,6 @@
       apply();
     }
 
-    // Mark the current month and dim past ones (roadmap only).
-    var d = new Date();
-    var ym = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2);
-    canvas.querySelectorAll('[data-month]').forEach(function (el) {
-      var m = el.getAttribute('data-month');
-      if (m === ym) el.classList.add('is-now');
-      else if (m < ym && el.classList.contains('board-cell')) el.classList.add('is-past');
-    });
-
     // Drag with mouse, pen or one finger; pinch with two.
     var pointers = new Map();
     var pinch = 0;
@@ -63,7 +55,7 @@
       return Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y);
     }
     view.addEventListener('pointerdown', function (e) {
-      if (e.target.closest('a, button, [contenteditable], .wp-note')) return;
+      if (e.target.closest('a, button, [contenteditable], .ed-note')) return;
       view.setPointerCapture(e.pointerId);
       pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
       if (pointers.size === 2) pinch = dist();
@@ -128,7 +120,7 @@
 
     // Content changed (work package board): keep the position, refresh the height.
     board.addEventListener('board:resize', function () {
-      view.style.height = Math.min(canvas.offsetHeight * s, window.innerHeight * 0.7) + 'px';
+      if (!fill) view.style.height = Math.min(canvas.offsetHeight * s, window.innerHeight * 0.7) + 'px';
       apply();
     });
     window.addEventListener('resize', fit);

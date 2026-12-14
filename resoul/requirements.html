@@ -1,47 +1,14 @@
 ---
-layout: resoul
+layout: resoul-editor
 title: Requirements map
 permalink: /resoul/requirements/
-board: true
+purpose: "Who covers each of the four things the call requires, and where are the gaps?"
+outcome: "a named organisation or an agreed gap in every row."
 ---
-{% assign req = site.data.resoul.requirements %}
-{% assign cats = site.data.resoul.partners.categories %}
-<section class="section section--white rs-board-section">
-<div class="container">
-<h1>Requirements map</h1>
-<p class="section-intro">The four things a proposal must do, set against the stakeholder categories the call expects. A cell is open until a partner covers it.</p>
-<ul class="rs-legend">
-<li><span class="note note--fixed">Filled</span> a partner covers this</li>
-<li><span class="note note--todo">Open</span> nobody yet</li>
-</ul>
-</div>
-<div class="board" data-board>
-<div class="board-tools">
-<button type="button" data-zoom="out" aria-label="Zoom out">&minus;</button>
-<button type="button" data-zoom="in" aria-label="Zoom in">+</button>
-<button type="button" data-zoom="fit">Fit</button>
-</div>
-<div class="board-viewport" tabindex="0" aria-label="Requirements map. Use the arrow keys to move.">
-<div class="board-canvas board-canvas--req" style="--cols: {{ cats | size }}">
-<div class="board-corner"></div>
-{% for c in cats %}<div class="board-col-head">{{ c.name }}</div>{% endfor %}
-{% for s in req.scope %}
-<div class="board-row-head"><span class="row-num">{{ forloop.index }}</span>{{ s.title }}<small>{{ s.text }}</small></div>
-{% for c in cats %}
-<div class="board-cell">
-{% assign hits = req.coverage | where: "scope", s.id | where: "category", c.id %}
-{% if hits.size > 0 %}
-{% for h in hits %}<div class="note note--fixed"><strong>{{ h.partner }}</strong></div>{% endfor %}
-{% else %}
-<div class="note note--todo"><span class="todo-tag">Open</span></div>
-{% endif %}
-</div>
-{% endfor %}
-{% endfor %}
-</div>
-</div>
-</div>
-<div class="container">
-<p class="section-note">{{ site.data.resoul.call.ssh }}</p>
-</div>
-</section>
+<script type="application/json" id="board-config">
+{ "id": "requirements", "endpoint": {{ site.resoul_boards_endpoint | jsonify }}, "colsEditable": false,
+  "cols": {{ site.data.resoul.partners.categories | jsonify }},
+  "rows": {{ site.data.resoul.requirements.scope | jsonify }},
+  "numberRows": true,
+  "published": {{ site.data.resoul.boards.requirements | jsonify }} }
+</script>

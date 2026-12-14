@@ -4,49 +4,44 @@ Working site for the Horizon Europe proposal on topic
 HORIZON-CL6-2027-01-CIRCBIO-05. It lives inside the TOS13 Jekyll site and is
 published at `https://space13.to/resoul/`. It is static: no backend.
 
+## Pages
+
+| Page | Purpose |
+|---|---|
+| `/resoul/` Call summary | Shared baseline: the call facts, read before a session |
+| `/resoul/roadmap/` | Board: what has to happen, and by when, to submit |
+| `/resoul/requirements/` | Board: who covers each of the four call requirements |
+| `/resoul/workpackages/` | Board: which work packages, and what each one does |
+| `/resoul/partners/` | Board: who is needed per stakeholder category |
+| `/resoul/contact/` | Contact details |
+
 ## Where things are
 
 | What | File |
 |---|---|
 | Call facts (summary page) | `_data/resoul/call.yml` |
-| Roadmap board: months, lanes, notes | `_data/resoul/roadmap.yml` |
-| Four scope items and who covers them | `_data/resoul/requirements.yml` |
-| Work package board (published state) | `_data/resoul/workpackages.json` |
-| Stakeholder categories and partners | `_data/resoul/partners.yml` |
+| Roadmap months and lanes | `_data/resoul/roadmap.yml` |
+| The four scope items (board rows) | `_data/resoul/requirements.yml` |
+| Stakeholder categories (board columns) | `_data/resoul/partners.yml` |
 | Contact details | `_data/resoul/contact.yml` |
-| Pages | `resoul/*.html` |
-| Header, navigation, footer | `_layouts/resoul.html` |
-| Styles / board pan and zoom | `assets/css/resoul.css`, `assets/js/resoul-board.js` |
+| Session question and outcome of a board | front matter of `resoul/<board>.html` |
+| Fixed notes and per-browser starting content | `_data/resoul/boards/*.json` |
+| Layouts | `_layouts/resoul.html`, `_layouts/resoul-editor.html` |
+| Styles, editor, pan and zoom | `assets/css/resoul.css`, `assets/js/resoul-editor.js`, `assets/js/resoul-board.js` |
+| Boards backend | `_tools/resoul-boards/` |
 
-## Editing content
+## Boards
 
-Edit the YAML files; the pages rebuild from them. Each file starts with a
-comment that shows the format.
+The boards are edited in the browser: "+ Note" in a cell, type, drag a note by
+its top bar, the dot changes its colour, × deletes it.
 
-- **Add a partner:** add it under its category in `partners.yml`. The category
-  then shows as "Filled" on the Partners page.
-- **Fill a cell of the requirements map:** add a `scope` / `category` /
-  `partner` entry to `coverage` in `requirements.yml`.
-- **Add a roadmap note:** add an item to `roadmap.yml` with its `lane` and
-  `month`. Use `kind: fixed` only for confirmed dates, `kind: todo` otherwise.
-- **Contact:** fill the empty values in `contact.yml`.
+Board content is **not** stored in this repository. It is stored by the boards
+backend in a Google Sheet, which also logs every change. Set-up and details:
+`_tools/resoul-boards/README.md`. Without that backend the boards keep their
+content in each visitor's browser only.
 
-Anything not yet confirmed is shown with a TODO or Open marker. Do not change
-values in `call.yml` without re-checking the EU Funding & Tenders Portal.
-
-## Work package board (co-design)
-
-`/resoul/workpackages/` is editable in the browser: add work packages as
-columns, add notes, drag notes between cells. Edits are stored in that
-browser only (localStorage); there is no shared live editing.
-
-To publish the result of a session for everyone:
-
-1. On the board, press **Export**. It downloads `workpackages.json`.
-2. Replace `_data/resoul/workpackages.json` with that file and merge to `main`.
-
-**Import** loads an exported file into another browser. **Reset** discards
-local edits and returns to the published board.
+Do not change values in `call.yml` without re-checking the EU Funding &
+Tenders Portal.
 
 ## Preview
 

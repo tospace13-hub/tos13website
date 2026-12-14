@@ -82,6 +82,29 @@
 .note-date { display: block; margin-top: 0.3rem; font-size: 0.75rem; }
 .note .todo-tag { margin-bottom: 0.3rem; }
 
+/* Work package board (editable) */
+.rs-save-note { font-size: 0.9rem; color: var(--gray); margin: 0.5rem 0 1.5rem; }
+.board-tools { flex-wrap: wrap; }
+.board-tools-gap { flex: 1 1 0; }
+.board-tools button.is-primary { background: var(--black); color: var(--yellow); }
+.board-tools button.is-primary:hover { background: #333; }
+.board-canvas--wp { min-height: 200px; }
+.wp-head { display: flex; align-items: flex-start; gap: 0.4rem; text-align: left; }
+.wp-num { flex: none; background: var(--yellow); color: var(--black); border-radius: 4px; padding: 0 0.35rem; }
+.wp-name { flex: 1 1 0; min-width: 0; text-transform: none; letter-spacing: 0; cursor: text; outline-offset: 2px; overflow-wrap: anywhere; }
+.wp-name:empty::before, .wp-text:empty::before { content: attr(data-placeholder); opacity: 0.55; font-weight: 400; }
+.wp-x { flex: none; font: inherit; font-weight: 700; line-height: 1; width: 1.3rem; height: 1.3rem; border: 0; border-radius: 4px; background: transparent; color: inherit; cursor: pointer; opacity: 0.6; }
+.wp-x:hover, .wp-x:focus-visible { opacity: 1; background: rgba(128,128,128,0.35); }
+.wp-empty { align-self: center; font-size: 0.85rem; color: var(--gray); padding: 0.6rem 0.75rem; }
+.wp-note { position: relative; padding: 0; background: var(--yellow); color: var(--black); }
+.wp-note.is-moving { z-index: 5; box-shadow: 0 8px 18px rgba(0,0,0,0.35); opacity: 0.92; }
+.wp-grip { display: flex; justify-content: flex-end; height: 1.4rem; background: var(--yellow-dark); border-radius: 4px 4px 0 0; cursor: grab; touch-action: none; }
+.wp-note.is-moving .wp-grip { cursor: grabbing; }
+.wp-text { min-height: 2.6rem; padding: 0.45rem 0.6rem 0.6rem; white-space: pre-wrap; overflow-wrap: anywhere; cursor: text; user-select: text; }
+.wp-text:focus-visible, .wp-name:focus-visible { outline: 2px solid currentColor; }
+.wp-add-note { font: inherit; font-size: 0.75rem; font-weight: 700; padding: 0.3rem; border: 1px dashed rgba(0,0,0,0.4); border-radius: 4px; background: transparent; color: var(--gray); cursor: pointer; margin-top: auto; }
+.wp-add-note:hover { background: var(--white); color: var(--black); }
+
 @media (max-width: 768px) {
   .rs-facts, .rs-scope { grid-template-columns: 1fr; }
   .rs .hero h1 { font-size: 1.6rem; }

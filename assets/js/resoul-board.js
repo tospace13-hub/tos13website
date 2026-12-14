@@ -63,7 +63,7 @@
       return Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y);
     }
     view.addEventListener('pointerdown', function (e) {
-      if (e.target.closest('a, button')) return;
+      if (e.target.closest('a, button, [contenteditable], .wp-note')) return;
       view.setPointerCapture(e.pointerId);
       pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
       if (pointers.size === 2) pinch = dist();
@@ -104,6 +104,7 @@
     }, { passive: false });
 
     view.addEventListener('keydown', function (e) {
+      if (e.target !== view) return;  // typing in a note must not move the board
       var step = 60;
       if (e.key === 'ArrowLeft') x += step;
       else if (e.key === 'ArrowRight') x -= step;
@@ -125,6 +126,11 @@
       });
     });
 
+    // Content changed (work package board): keep the position, refresh the height.
+    board.addEventListener('board:resize', function () {
+      view.style.height = Math.min(canvas.offsetHeight * s, window.innerHeight * 0.7) + 'px';
+      apply();
+    });
     window.addEventListener('resize', fit);
     fit();
   });

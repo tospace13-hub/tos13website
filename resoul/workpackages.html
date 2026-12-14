@@ -1,0 +1,33 @@
+---
+layout: resoul
+title: Work packages
+permalink: /resoul/workpackages/
+board: true
+---
+<section class="section section--white rs-board-section">
+<div class="container">
+<h1>Work packages</h1>
+<p class="section-intro">Co-design board: add work packages as columns, then place notes against the four things a proposal must do. Drag a note by its top bar to move it.</p>
+<p class="rs-save-note"><strong>Changes are saved in this browser only.</strong> Other people do not see them until you export the board and it is published. <span id="wp-status" role="status"></span></p>
+</div>
+<div class="board" data-board id="wp-board">
+<div class="board-tools">
+<button type="button" id="wp-add" class="is-primary">+ Work package</button>
+<button type="button" id="wp-export">Export</button>
+<button type="button" id="wp-import">Import</button>
+<button type="button" id="wp-reset">Reset</button>
+<span class="board-tools-gap"></span>
+<button type="button" data-zoom="out" aria-label="Zoom out">&minus;</button>
+<button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+<button type="button" data-zoom="fit">Fit</button>
+</div>
+<div class="board-viewport" tabindex="0" aria-label="Work package board. Use the arrow keys to move.">
+<div class="board-canvas board-canvas--wp"></div>
+</div>
+</div>
+<input type="file" id="wp-file" accept="application/json,.json" hidden>
+<noscript><div class="container"><p class="section-note">This board needs JavaScript.</p></div></noscript>
+<script type="application/json" id="wp-rows">{{ site.data.resoul.requirements.scope | jsonify }}</script>
+<script type="application/json" id="wp-published">{{ site.data.resoul.workpackages | jsonify }}</script>
+</section>
+<script src="{{ '/assets/js/resoul-workpackages.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

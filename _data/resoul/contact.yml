@@ -1,0 +1,5 @@
+# Contact details. Leave a value empty until it is confirmed: the page then
+# shows a TODO marker instead of inventing one.
+coordinator: ""   # TODO: name of the contact person
+organisation: ""  # TODO
+email: ""         # TODO

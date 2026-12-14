@@ -1,0 +1,53 @@
+---
+layout: resoul
+title: Call summary
+permalink: /resoul/
+---
+{% assign call = site.data.resoul.call %}
+<section class="hero">
+<div class="hero-inner">
+<p class="label">{{ call.topic_id }}</p>
+<h1>{{ call.topic_title }}</h1>
+<p>A Horizon Europe topic on footwear circularity. This site tracks the call, the route to the deadline, what a proposal must cover and which partners are still needed.</p>
+<a href="{{ call.portal_url }}" class="btn" target="_blank" rel="noopener">Topic page on the EU portal</a>
+</div>
+</section>
+
+<section class="section section--white">
+<div class="container">
+<h2>The call at a glance</h2>
+<p class="section-intro">Source: EU Funding &amp; Tenders Portal, checked {{ call.checked }}.</p>
+<div class="stats rs-facts">
+{% for fact in call.facts %}
+<div class="stat">
+<p class="label">{{ fact.label }}</p>
+<span class="stat-value">{{ fact.value }}</span>
+{% if fact.note != "" %}<p>{{ fact.note }}</p>{% endif %}
+</div>
+{% endfor %}
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2>What proposals must do</h2>
+<ol class="rs-scope">
+{% for item in site.data.resoul.requirements.scope %}
+<li><h3>{{ item.title }}</h3><p>{{ item.text }}</p></li>
+{% endfor %}
+</ol>
+<p class="section-note"><a href="{{ '/resoul/requirements/' | relative_url }}">See who covers each item on the requirements map.</a></p>
+</div>
+</section>
+
+<section class="section section--white">
+<div class="container">
+<h2>Who must be involved</h2>
+<div class="prose">
+<p>{{ call.consortium }}</p>
+<p>{{ call.ssh }}</p>
+</div>
+<p class="section-note"><a href="{{ '/resoul/partners/' | relative_url }}">See which stakeholder categories are filled and which are open.</a></p>
+</div>
+</section>

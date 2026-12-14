@@ -1,0 +1,20 @@
+---
+layout: resoul
+title: Contact
+permalink: /resoul/contact/
+---
+{% assign c = site.data.resoul.contact %}
+<section class="section section--white prose-page">
+<div class="container">
+<h1>Contact</h1>
+<p class="section-intro">For questions about the proposal or about joining the consortium.</p>
+<dl class="rs-contact">
+<dt>Contact person</dt>
+<dd>{% if c.coordinator != "" %}{{ c.coordinator }}{% else %}<span class="todo-tag">TODO</span>{% endif %}</dd>
+<dt>Organisation</dt>
+<dd>{% if c.organisation != "" %}{{ c.organisation }}{% else %}<span class="todo-tag">TODO</span>{% endif %}</dd>
+<dt>Email</dt>
+<dd>{% if c.email != "" %}<a href="mailto:{{ c.email }}">{{ c.email }}</a>{% else %}<span class="todo-tag">TODO</span>{% endif %}</dd>
+</dl>
+</div>
+</section>

@@ -1,0 +1,37 @@
+# Roadmap board: months are columns, lanes are rows, items are the notes.
+# Only the two "fixed" items are verified call dates. Everything else is a
+# placeholder until supplied: keep kind: todo on anything not confirmed.
+months:
+  - { id: "2026-12", label: "Dec 2026" }
+  - { id: "2027-01", label: "Jan 2027" }
+  - { id: "2027-02", label: "Feb 2027" }
+  - { id: "2027-03", label: "Mar 2027" }
+  - { id: "2027-04", label: "Apr 2027" }
+  - { id: "2027-05", label: "May 2027" }
+  - { id: "2027-06", label: "Jun 2027" }
+  - { id: "2027-07", label: "Jul 2027" }
+  - { id: "2027-08", label: "Aug 2027" }
+  - { id: "2027-09", label: "Sep 2027" }
+lanes:
+  - { id: call,       name: "Call" }
+  - { id: consortium, name: "Consortium" }
+  - { id: proposal,   name: "Proposal" }
+items:
+  - lane: call
+    month: "2027-04"
+    kind: fixed
+    date: "20 April 2027"
+    title: "Call opens"
+  - lane: call
+    month: "2027-09"
+    kind: fixed
+    date: "22 September 2027, 17:00 Brussels time"
+    title: "Submission deadline"
+  - lane: consortium
+    month: "2026-12"
+    kind: todo
+    title: "Consortium milestones to be supplied"
+  - lane: proposal
+    month: "2026-12"
+    kind: todo
+    title: "Proposal milestones to be supplied"

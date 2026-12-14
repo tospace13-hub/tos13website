@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {%- assign call = site.data.resoul.call %}
+  <title>{{ page.title }} · {{ call.working_title }}</title>
+  <meta name="description" content="{{ call.topic_title }} ({{ call.topic_id }})">
+  <!-- Proposal in preparation: kept out of search engines. -->
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}?v=2" sizes="any">
+  <meta name="theme-color" content="#FFF799">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="stylesheet" href="{{ '/assets/css/resoul.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body class="rs">
+
+  <header class="site-header">
+    <div class="container">
+      <div class="site-title-block">
+        <p class="site-title"><a href="{{ '/resoul/' | relative_url }}">Re<span class="highlight">Soul</span></a></p>
+        <p class="site-tagline">Horizon Europe proposal in preparation &mdash; {{ call.topic_id }}</p>
+      </div>
+      <nav class="site-nav rs-nav" aria-label="Main">
+        <ul>
+          {%- assign nav = "Call|/resoul/,Roadmap|/resoul/roadmap/,Requirements|/resoul/requirements/,Partners|/resoul/partners/,Contact|/resoul/contact/" | split: "," %}
+          {%- for item in nav %}
+          {%- assign parts = item | split: "|" %}
+          <li><a href="{{ parts[1] | relative_url }}"{% if page.url == parts[1] %} aria-current="page"{% endif %}>{{ parts[0] }}</a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-content">
+    <div class="container">
+      {{ content }}
+    </div>
+  </main>
+
+  <footer class="site-footer rs-footer">
+    <div class="container">
+      <p class="footer-note">Working site for a proposal in preparation. It is not an official European Commission page; the <a href="{{ call.portal_url }}" target="_blank" rel="noopener">EU Funding &amp; Tenders Portal</a> is the authoritative source for the call.</p>
+      <p class="footer-note">Hosted by <a href="{{ '/' | relative_url }}">Textile Opportunity Space 13</a>.</p>
+    </div>
+  </footer>
+
+  {%- if page.board %}
+  <script src="{{ '/assets/js/resoul-board.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  {%- endif %}
+</body>
+</html>

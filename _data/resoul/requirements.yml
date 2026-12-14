@@ -1,0 +1,23 @@
+# The four scope items of the call (rows of the requirements map).
+# Wording follows the project brief; do not paraphrase without re-checking the call text.
+scope:
+  - id: assess
+    title: "Assess"
+    text: "Assess the technical, environmental, economic and social challenges and benefits of footwear circularity."
+  - id: methods
+    title: "Develop and test methods"
+    text: "Develop and test collection, sorting, preparation-for-reuse and recycling methods, integrating digital tools including AI and the Digital Product Passport, and minimising hazardous chemicals and microplastics release."
+  - id: business
+    title: "Business models"
+    text: "Develop circular business models, including take-back and design for reuse and recycling."
+  - id: collaboration
+    title: "Stakeholder collaboration"
+    text: "Develop and test stakeholder collaboration solutions."
+
+# Who covers what. One entry per filled cell; every other cell shows as "Open".
+# `scope` is a scope id above, `category` is a category id in partners.yml.
+# Example:
+#   - scope: methods
+#     category: waste-managers
+#     partner: "Name of the organisation"
+coverage: []   # TODO: fill once partners are confirmed

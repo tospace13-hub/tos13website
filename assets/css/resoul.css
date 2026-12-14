@@ -1,0 +1,94 @@
+/* ReSoul pages (/resoul/). Loaded after style.css and reuses its variables. */
+
+.rs .site-title { text-transform: none; }
+.rs .site-title a { color: inherit; text-decoration: none; }
+.rs-nav ul { flex-wrap: wrap; gap: 0.25rem 1.25rem; justify-content: flex-end; }
+.rs-nav a {
+  color: var(--black); text-decoration: none; font-weight: 700; font-size: 0.8rem;
+  text-transform: uppercase; letter-spacing: 0.08em; padding: 0.35rem 0; border-bottom: 2px solid transparent;
+}
+.rs-nav a:hover, .rs-nav a[aria-current="page"] { border-bottom-color: var(--black); }
+.rs .hero h1 { font-size: 2.4rem; }
+.rs .hero .label { margin-bottom: 1rem; }
+.rs h1 { font-size: 2.2rem; line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 1rem; }
+.rs-footer .footer-note + .footer-note { margin-top: 0.5rem; }
+
+/* Call summary */
+.rs-facts { grid-template-columns: repeat(3, 1fr); }
+.rs-facts .stat-value { font-size: 1.9rem; }
+.rs-scope { list-style: none; counter-reset: scope; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin-top: 2rem; }
+.rs-scope li { counter-increment: scope; background: var(--white); border-radius: 12px; padding: 1.75rem; }
+.rs-scope li::before {
+  content: counter(scope); display: inline-flex; align-items: center; justify-content: center;
+  width: 2rem; height: 2rem; border-radius: 50%; background: var(--black); color: var(--yellow); font-weight: 700; margin-bottom: 0.75rem;
+}
+.rs-scope h3 { font-size: 1.1rem; margin-bottom: 0.4rem; }
+.rs-scope p { color: var(--gray); font-size: 0.95rem; }
+
+/* TODO / status markers */
+.todo-tag {
+  display: inline-block; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  border: 1px dashed var(--black); border-radius: 4px; padding: 0.05rem 0.4rem; background: var(--yellow-light);
+}
+
+/* Partners */
+.rs-count { margin: 1.5rem 0; }
+.rs-partners { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
+.rs-partners > li { border-radius: 12px; padding: 1.25rem; border: 2px dashed rgba(0,0,0,0.35); background: var(--yellow-light); }
+.rs-partners > li.is-filled { border: 2px solid var(--black); background: var(--yellow); }
+.rs-partners h2 { font-size: 1.05rem; margin-bottom: 0.4rem; }
+.rs-partners .status { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.rs-partners p, .rs-partners ul { font-size: 0.9rem; color: var(--gray); margin-top: 0.4rem; list-style: none; }
+
+/* Contact */
+.rs-contact { display: grid; grid-template-columns: max-content 1fr; gap: 0.75rem 2rem; margin-top: 2rem; }
+.rs-contact dt { font-weight: 700; }
+
+/* === Board (roadmap and requirements map) === */
+.rs-board-section { padding-bottom: 3rem; }
+.rs-legend { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin: 1rem 0 1.5rem; font-size: 0.85rem; color: var(--gray); }
+.rs-legend .note { display: inline-block; padding: 0.1rem 0.5rem; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; box-shadow: none; min-height: 0; }
+
+.board { position: relative; margin: 0 1rem; border: 1px solid rgba(0,0,0,0.15); border-radius: 12px; background: #F4F1DE; overflow: hidden; }
+.board-tools { display: none; gap: 0.35rem; justify-content: flex-end; padding: 0.5rem; background: var(--white); border-bottom: 1px solid rgba(0,0,0,0.15); }
+.board.is-live .board-tools { display: flex; }
+.board-tools button {
+  font: inherit; font-weight: 700; font-size: 0.8rem; min-width: 2.25rem; height: 2.25rem; padding: 0 0.6rem;
+  border: 1px solid var(--black); border-radius: 8px; background: var(--white); color: var(--black); cursor: pointer;
+}
+.board-tools button:hover { background: var(--yellow); }
+.board-viewport { height: min(70vh, 640px); overflow: auto; }  /* scrolls when the script has not run */
+.board.is-live .board-viewport { overflow: hidden; cursor: grab; touch-action: none; user-select: none; }
+.board.is-live .board-viewport.is-dragging { cursor: grabbing; }
+.board-viewport:focus-visible { outline: 2px solid var(--black); outline-offset: -2px; }
+
+.board-canvas { display: grid; width: max-content; gap: 6px; padding: 16px; transform-origin: 0 0; }
+.board-canvas--roadmap { grid-template-columns: 130px repeat(var(--cols), 200px); }
+.board-canvas--req { grid-template-columns: 280px repeat(var(--cols), 170px); }
+.board-col-head, .board-row-head { font-weight: 700; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.6rem 0.75rem; border-radius: 8px; background: var(--black); color: var(--yellow); line-height: 1.3; }
+.board-col-head { text-align: center; }
+.board-col-head.is-now { background: var(--yellow); color: var(--black); outline: 2px solid var(--black); }
+.board-col-head.is-now::after { content: " · now"; }
+.board-row-head small { display: block; margin-top: 0.4rem; font-weight: 400; font-size: 0.75rem; text-transform: none; letter-spacing: 0; color: var(--white); line-height: 1.45; }
+.board-row-head .row-num { display: inline-flex; align-items: center; justify-content: center; width: 1.4rem; height: 1.4rem; margin-right: 0.4rem; border-radius: 50%; background: var(--yellow); color: var(--black); }
+.board-cell { min-height: 130px; padding: 8px; border-radius: 8px; background: rgba(255,255,255,0.55); display: flex; flex-direction: column; gap: 6px; }
+.board-cell.is-now { background: rgba(255,247,153,0.7); }
+.board-cell.is-past { opacity: 0.55; }
+
+.note { display: block; padding: 0.6rem 0.7rem; border-radius: 4px; font-size: 0.85rem; line-height: 1.35; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+.note strong { display: block; }
+.note--fixed { background: var(--black); color: var(--yellow); }
+.note--todo { background: var(--white); color: var(--black); border: 1px dashed rgba(0,0,0,0.5); box-shadow: none; }
+.note-date { display: block; margin-top: 0.3rem; font-size: 0.75rem; }
+.note .todo-tag { margin-bottom: 0.3rem; }
+
+@media (max-width: 768px) {
+  .rs-facts, .rs-scope { grid-template-columns: 1fr; }
+  .rs .hero h1 { font-size: 1.6rem; }
+  .rs h1 { font-size: 1.7rem; }
+}
+@media (max-width: 600px) {
+  .rs-nav ul { justify-content: center; }
+  .board { margin: 0 0.5rem; }
+  .board-viewport { height: 65vh; }
+}
